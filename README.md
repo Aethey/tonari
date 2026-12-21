@@ -2,7 +2,16 @@
 
 [Explore Tonari](https://aethey.github.io/tonari/)
 
-Tonari brings Codex activity from your Mac to an animated companion on your iPhone. Follow parallel tasks, review completed work, and bring the companion onto your desktop.
+Tonari pairs your iPhone with your Mac over Bluetooth. An animated companion shows you what Codex is doing while you work.
+
+## Features
+
+- **Live task board** — Track parallel sessions and subtasks, see the latest step, and spot tasks waiting for your input.
+- **Daily activity** — Review completed tasks, check token usage, and see when your Codex quota resets.
+- **Desktop companion** — Drag your companion from iPhone to Mac. Let it peek in from any screen edge, even upside down from the top.
+- **Six room styles** — Choose a whiteboard, a departures board, sticky notes, or another layout. Lighting and scenery change with local time, weather, and the seasons.
+- **Tonari Studio** — Turn sprite sheets or image sequences into custom animations on your Mac and sync them to your iPhone.
+- **Privacy controls** — Choose whether to share task titles, project names, and usage with your paired phone.
 
 ## Getting started
 
@@ -11,7 +20,3 @@ Tonari brings Codex activity from your Mac to an animated companion on your iPho
 3. Select the Mac in Tonari on iPhone and enter the pairing key. Task titles are private by default.
 
 [Optional Codex hooks](codex-hooks/README.md) provide earlier status updates.
-
-## Website
-
-Open [website/index.html](website/index.html) locally. The [Pages workflow](.github/workflows/pages.yml) publishes only the website directory when the site or workflow changes on main.
