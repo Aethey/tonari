@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tonari — A companion for Codex</title>
+<meta name="description" content="Watch Codex work from your iPhone, bring a tiny companion to your Mac, and create your own animations in Tonari Studio.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="demo.js"></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top"><img src="assets/icon.png" alt="">Tonari</a>
+  <nav aria-label="Main"><a href="#board">Tasks</a><a href="#crossing">Desktop</a><a href="#studio">Studio</a></nav>
+  <button id="motion" aria-label="Pause animations" title="Pause animations"></button>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="platform"><svg viewBox="0 0 32 22" aria-hidden="true"><rect x="1" y="2" width="21" height="14" rx="2"/><path d="M7 20h9m-4-4v4"/><rect x="19" y="6" width="11" height="15" rx="2" fill="white"/><path d="M24 18h1"/></svg> macOS &amp; iOS</div>
+      <h1>A little company<br>for Codex<span>.</span></h1>
+      <p>Follow Codex tasks on your iPhone. Watch your companion think, type, and take a coffee break as work unfolds on your Mac.</p>
+      <div class="actions"><a class="primary" href="#board">Explore tasks <span>↓</span></a>
+      <button class="peek">Try a surprise visit ↗</button></div>
+    </div>
+    <div class="preview">
+      <div class="stage">
+        <i></i><i></i><i></i>
+        <img id="character" src="assets/work0.webp" alt="Tonari companion typing on a laptop">
+      </div>
+      <div class="switch" role="group" aria-label="Preview a companion state">
+        <button aria-pressed="true">Working</button><button aria-pressed="false">Thinking</button><button aria-pressed="false">Idle</button>
+      </div>
+    </div>
+  </section>
+  <section class="feature" id="board">
+    <div class="copy">
+      <small>01 &nbsp; / &nbsp; Task board</small>
+      <h2>Three tasks.<br>One glance.</h2>
+      <p>Follow parallel Codex sessions and their subtasks over Bluetooth. Pick a task to see its latest step, or check Today for finished work and token counts.</p>
+      <p class="aside">On Mac, pin one session in the menu bar or automatically follow the newest one.</p>
+    </div>
+    <div class="dashboard">
+      <div class="panel">
+        <div class="tabs" role="group" aria-label="Task view">
+          <button aria-pressed="true">Live · 3</button><button aria-pressed="false">Today · 2 done</button>
+        </div>
+        <div class="rows"></div>
+        <div class="detail" aria-live="polite"></div>
+        <div class="usage">Codex · 5h <span>68% left</span><div></div></div>
+      </div>
+      <div class="caption">Interactive preview · Sample data</div>
+    </div>
+  </section>
+  <section id="themes">
+    <small>Six room styles</small>
+    <h2>Same tasks, different rooms.</h2>
+    <p>Switch from a handwritten board to a departures display or a wall of sticky notes. The room changes with the time of day, the season, and local weather.</p>
+    <div class="themes" role="group" aria-label="Preview board styles"></div>
+    <div class="room" data-style="0">
+      <div class="sample"><strong>Build search</strong><span>Review filters</span><span>Polish icons</span></div>
+      <img src="assets/think1.webp" alt="Tonari thinking beside the board" loading="lazy">
+    </div>
+  </section>
+  <section class="feature" id="crossing">
+    <div class="copy">
+      <small>02 &nbsp; / &nbsp; Desktop room</small>
+      <h2>From phone<br>to desktop.</h2>
+      <p>Open the desktop room on your Mac, then drag your companion to the edge of your iPhone. Your task board stays on the phone while your companion settles in on the Mac.</p>
+      <p class="aside">Enable outings to let Tonari peek around a random edge of your desktop, even upside down from the top. Call your companion back from your iPhone anytime.</p>
+      <div class="actions"><button class="secondary" id="move">Move to Mac <span>→</span></button><button class="peek">Try a surprise visit ↗</button></div>
+    </div>
+    <div class="scene">
+      <div class="devices">
+        <div class="mini"></div><div class="mac"><b>Tonari</b></div>
+        <img id="traveler" src="assets/greeting1.webp" alt="Companion on iPhone" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <section class="feature" id="studio">
+    <div class="copy">
+      <small>03 &nbsp; / &nbsp; Tonari Studio</small>
+      <h2>Make it yours.</h2>
+      <p>Import a sprite sheet or a sequence of images on your Mac. Adjust each frame, set the timing, and sync your custom actions to your iPhone.</p>
+    </div>
+    <div class="scene">
+      <div class="window">
+        <div class="bar">Tonari Studio</div>
+        <div class="canvas"><img id="frame" src="assets/coffee0.webp" alt="Coffee break animation preview" loading="lazy"></div>
+        <div class="timeline" role="group" aria-label="Select a coffee break frame"></div>
+      </div>
+    </div>
+  </section>
+  <section class="privacy">
+    <small>Sharing controls</small>
+    <h2>Your work stays yours.</h2>
+    <p>Tonari reads Codex sessions locally on your Mac. Choose whether task titles, project names, and usage appear on your paired iPhone. Title sharing starts off.</p>
+  </section>
+</main>
+<div id="visitor" hidden aria-hidden="true"><img src="assets/greeting0.webp" alt=""></div>
+<footer><a class="brand" href="#top"><img src="assets/icon.png" alt="">Tonari</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

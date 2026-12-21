@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Tonari</string>
+    <key>CFBundleName</key>
+    <string>Tonari</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Tonari sends an approximate location to Open-Meteo for local weather and daylight in your room.</string>
+    <key>NSLocationDefaultAccuracyReduced</key>
+    <true/>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Bluetooth lets Tonari see what Codex is doing on your Mac.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Tonari uses your local network to receive character moves from your paired Mac.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_tonari-sync._tcp</string>
+    </array>
+    <key>UTImportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key>
+            <string>io.tonari.character-profile</string>
+            <key>UTTypeDescription</key>
+            <string>Tonari Character Profile</string>
+            <key>UTTypeConformsTo</key>
+            <array><string>public.json</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict>
+                <key>public.filename-extension</key>
+                <array><string>tonariprofile</string></array>
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>

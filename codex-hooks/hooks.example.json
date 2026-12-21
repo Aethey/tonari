@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 -I '/ABSOLUTE/PATH/codex-hooks/tonari_hook.py'",
+            "timeout": 2
+          }
+        ]
+      }
+    ],
+    "PreModelRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 -I '/ABSOLUTE/PATH/codex-hooks/tonari_hook.py'",
+            "timeout": 2
+          }
+        ]
+      }
+    ]
+  }
+}
