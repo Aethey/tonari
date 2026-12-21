@@ -70,3 +70,12 @@ __pycache__/
 *.py[cod]
 .venv/
 node_modules/
+
+# Only the selected character animations are public by default.
+!/image/
+/image/*
+!/image/animations/
+/image/animations/*
+!/image/animations/think.webp
+!/image/animations/work.webp
+!/image/animations/coffee.webp

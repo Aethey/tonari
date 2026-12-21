@@ -1,17 +1,35 @@
-# Tonari
+<h1 align="center">Tonari</h1>
 
-[Explore Tonari](https://aethey.github.io/tonari/)
+<p align="center">
+  A little company for Codex on Mac and iPhone.<br>
+  <a href="https://aethey.github.io/tonari/"><strong>Try the interactive demo</strong></a> · <a href="#getting-started">Getting started</a>
+</p>
 
-Tonari pairs your iPhone with your Mac over Bluetooth. An animated companion shows you what Codex is doing while you work.
+When Codex starts a task on your Mac, your companion heads to the desk on your iPhone. The sticky note shows the project, task, and current step. You can keep your editor in focus and glance at your phone to see when Codex needs you.
 
-## Features
+<p align="center">
+  <img src="image/animations/think.webp" height="106" alt="Thinking">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="image/animations/work.webp" height="106" alt="Typing on a laptop">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="image/animations/coffee.webp" height="106" alt="Taking a coffee break">
+</p>
 
-- **Live task board** — Track parallel sessions and subtasks, see the latest step, and spot tasks waiting for your input.
-- **Daily activity** — Review completed tasks, check token usage, and see when your Codex quota resets.
-- **Desktop companion** — Drag your companion from iPhone to Mac. Let it peek in from any screen edge, even upside down from the top.
-- **Six room styles** — Choose a whiteboard, a departures board, sticky notes, or another layout. Lighting and scenery change with local time, weather, and the seasons.
-- **Tonari Studio** — Turn sprite sheets or image sequences into custom animations on your Mac and sync them to your iPhone.
-- **Privacy controls** — Choose whether to share task titles, project names, and usage with your paired phone.
+## Follow several tasks at once
+
+- **Live board** — Follow parallel sessions and subtasks, or pin one session from the Mac menu bar.
+- **Today** — Review completed tasks and token counts. Check your remaining Codex quota and the next reset.
+- **Sharing controls** — Pair over Bluetooth and choose whether to share project names, task titles, and usage. Task titles stay private by default.
+
+When the queue clears, your companion can settle into the armchair. Choose from six room styles, including sticky notes, a departures board, and a quest log. The view outside changes with the time, weather, and season.
+
+## Bring your companion to the Mac
+
+Drag your companion to the edge of your iPhone to move it into a small desktop room. The task board stays on your phone. Allow outings and you might catch a wave from the side of your screen, or a peek upside down from the top.
+
+## Choose how your companion reacts
+
+In **Tonari Studio**, import a sprite sheet or individual frames, adjust the timing, and assign animations to Codex events. Want more walks and fewer naps? Give walking a higher weight, then sync the changes to your iPhone.
 
 ## Getting started
 
