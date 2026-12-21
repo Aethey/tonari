@@ -71,7 +71,7 @@ __pycache__/
 .venv/
 node_modules/
 
-# Only the selected character animations are public by default.
+# Keep new captures private unless individually selected.
 !/image/
 /image/*
 !/image/animations/
@@ -79,3 +79,8 @@ node_modules/
 !/image/animations/think.webp
 !/image/animations/work.webp
 !/image/animations/coffee.webp
+!/image/1.png
+!/image/menu-masked.png
+!/image/3.png
+!/image/4.PNG
+!/image/5.PNG
